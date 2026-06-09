@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="fi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Siivous Vantaa | Siivouspalvelu Koteihin & Yrityksiin – Vantaa</title>
+<meta name="description" content="Monipuoliset siivouspalvelut Vantaalla – kotisiivous, yrityssiivous ja loppusiivous. Versatile cleaning services in Vantaa – home, office & end-of-tenancy. ☎ 044 722 0902">
+<meta name="keywords" content="siivouspalvelu Vantaa, kotisiivous Vantaa, yrityssiivous Vantaa, loppusiivous Vantaa, cleaning service Vantaa, Siivous Vantaa">
+<meta name="robots" content="index, follow">
+<meta name="geo.region" content="FI-ES">
+<meta name="geo.placename" content="Vantaa, Finland">
+<meta name="geo.position" content="60.3021;25.0187">
+<link rel="canonical" href="https://www.siivousvantaa.fi/">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Siivous Vantaa – Kotisiivous & Yrityssiivous">
+<meta property="og:description" content="Monipuoliset siivouspalvelut Vantaalla. Versatile cleaning services in Vantaa. ☎ 044 722 0902">
+<meta property="og:locale" content="fi_FI">
+<meta property="og:locale:alternate" content="en_GB">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "HomeAndConstructionBusiness",
+  "name": "Siivous Vantaa",
+  "description": "Monipuoliset siivouspalvelut Vantaalla – kotisiivous, yrityssiivous ja loppusiivous.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Liljatie 12",
+    "addressLocality": "Vantaa",
+    "postalCode": "01300",
+    "addressCountry": "FI"
+  },
+  "geo": {"@type":"GeoCoordinates","latitude":60.3021,"longitude":25.0187},
+  "telephone": "+358447220902",
+  "priceRange": "€€",
+  "areaServed": ["Vantaa","Helsinki","Espoo","Kerava"],
+  "serviceType": ["Kotisiivous","Yrityssiivous","Loppusiivous","Home cleaning","Office cleaning","End of tenancy"]
+}
+</script>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=Fraunces:ital,wght@0,700;1,400&display=swap" rel="stylesheet">
+
+<style>
+:root {
+  --navy: #0f1f2e;
+  --navy-mid: #1a3448;
+  --sky: #4a9eca;
+  --sky-light: #7bbfe0;
+  --sky-pale: #e8f4fb;
+  --white: #ffffff;
+  --off: #f4f8fb;
+  --muted: #7a9ab0;
+  --border: #d4e6f1;
+  --font-display: 'Fraunces', serif;
+  --font-body: 'Space Grotesk', sans-serif;
+}
+
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
+html{scroll-behavior:smooth;}
+body{background:var(--white);color:var(--navy);font-family:var(--font-body);font-weight:300;line-height:1.65;overflow-x:hidden;}
+
+.lang-fi .en{display:none;}
+.lang-en .fi{display:none;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;justify-content:space-between;align-items:center;padding:1.1rem 2.5rem;background:rgba(15,31,46,0.97);backdrop-filter:blur(10px);}
+.nav-logo{font-family:var(--font-display);font-size:1.3rem;color:var(--white);text-decoration:none;letter-spacing:-0.01em;}
+.nav-logo span{color:var(--sky);font-style:italic;}
+.nav-links{display:flex;gap:2rem;list-style:none;align-items:center;}
+.nav-links a{color:rgba(255,255,255,0.6);text-decoration:none;font-size:0.82rem;font-weight:400;letter-spacing:0.06em;transition:color 0.2s;}
+.nav-links a:hover{color:var(--white);}
+.lang-btn{background:none;border:1px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.4);padding:0.28rem 0.65rem;border-radius:4px;font-family:var(--font-body);font-size:0.72rem;cursor:pointer;transition:all 0.2s;letter-spacing:0.05em;}
+.lang-btn.active,.lang-btn:hover{background:var(--sky);border-color:var(--sky);color:var(--white);}
+.cta-nav{background:var(--sky) !important;color:var(--white) !important;padding:0.5rem 1.2rem;border-radius:6px;font-weight:500 !important;font-size:0.82rem !important;transition:background 0.2s !important;}
+.cta-nav:hover{background:var(--sky-light) !important;color:var(--navy) !important;}
+
+/* HERO */
+#hero{min-height:100vh;background:var(--navy);display:grid;grid-template-columns:55% 45%;padding-top:68px;overflow:hidden;}
+.hero-left{display:flex;flex-direction:column;justify-content:center;padding:5rem 3rem 5rem 3.5rem;position:relative;}
+.hero-left::after{content:'';position:absolute;bottom:-80px;left:-80px;width:300px;height:300px;border-radius:50%;background:radial-gradient(circle,rgba(74,158,202,0.12) 0%,transparent 70%);pointer-events:none;}
+
+.hero-tag{font-size:0.7rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--sky);font-weight:500;margin-bottom:1.2rem;display:flex;align-items:center;gap:0.6rem;}
+.hero-tag::before{content:'';width:28px;height:1px;background:var(--sky);}
+
+h1{font-family:var(--font-display);font-size:clamp(3rem,5.5vw,5rem);font-weight:700;line-height:1.0;color:var(--white);margin-bottom:1.5rem;letter-spacing:-0.02em;}
+h1 em{color:var(--sky);font-style:italic;font-weight:400;}
+
+.hero-sub{font-size:1rem;color:rgba(255,255,255,0.6);max-width:400px;margin-bottom:2.5rem;line-height:1.75;}
+
+.hero-btns{display:flex;gap:0.8rem;flex-wrap:wrap;margin-bottom:3rem;}
+.btn-primary{display:inline-flex;align-items:center;gap:0.4rem;background:var(--sky);color:var(--white);padding:0.85rem 1.8rem;border-radius:6px;text-decoration:none;font-weight:500;font-size:0.88rem;transition:background 0.2s;}
+.btn-primary:hover{background:var(--sky-light);color:var(--navy);}
+.btn-ghost{display:inline-flex;align-items:center;gap:0.4rem;background:transparent;color:rgba(255,255,255,0.7);padding:0.85rem 1.8rem;border-radius:6px;text-decoration:none;font-weight:400;font-size:0.88rem;border:1px solid rgba(255,255,255,0.2);transition:all 0.2s;}
+.btn-ghost:hover{border-color:var(--sky);color:var(--sky);}
+
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:rgba(255,255,255,0.07);border:1px solid rgba(255,255,255,0.07);border-radius:8px;overflow:hidden;}
+.stat-box{background:rgba(255,255,255,0.03);padding:1rem 1.2rem;text-align:center;}
+.stat-n{font-family:var(--font-display);font-size:1.8rem;color:var(--sky);line-height:1;}
+.stat-l{font-size:0.68rem;text-transform:uppercase;letter-spacing:0.1em;color:rgba(255,255,255,0.4);margin-top:0.2rem;}
+
+.hero-right{background:var(--navy-mid);display:flex;align-items:center;justify-content:center;padding:3rem 2rem;position:relative;overflow:hidden;}
+.hero-right::before{content:'';position:absolute;top:0;left:0;right:0;bottom:0;background-image:repeating-linear-gradient(45deg,transparent,transparent 30px,rgba(74,158,202,0.03) 30px,rgba(74,158,202,0.03) 31px);}
+.service-list{position:relative;z-index:1;display:flex;flex-direction:column;gap:1rem;width:100%;max-width:320px;}
+.svc-pill{background:rgba(255,255,255,0.05);border:1px solid rgba(74,158,202,0.2);border-radius:10px;padding:1.2rem 1.5rem;display:flex;align-items:center;gap:1rem;transition:all 0.2s;cursor:default;}
+.svc-pill:hover{background:rgba(74,158,202,0.1);border-color:rgba(74,158,202,0.4);}
+.svc-pill-icon{font-size:1.4rem;min-width:1.8rem;text-align:center;}
+.svc-pill-name{font-weight:500;font-size:0.9rem;color:var(--white);margin-bottom:0.15rem;}
+.svc-pill-desc{font-size:0.75rem;color:rgba(255,255,255,0.45);}
+
+/* STRIP */
+.strip{background:var(--sky);padding:0.85rem 2.5rem;display:flex;justify-content:center;gap:3rem;flex-wrap:wrap;}
+.strip-item{display:flex;align-items:center;gap:0.5rem;font-size:0.8rem;font-weight:500;color:rgba(255,255,255,0.92);letter-spacing:0.04em;}
+
+/* SECTIONS */
+#palvelut,#miten,#yhteystiedot{padding:5.5rem 2.5rem;max-width:1100px;margin:0 auto;}
+#arvostelut{padding:5.5rem 2.5rem;background:var(--off);}
+#arvostelut .inner{max-width:1100px;margin:0 auto;}
+
+.eyebrow{font-size:0.68rem;letter-spacing:0.2em;text-transform:uppercase;color:var(--sky);font-weight:500;margin-bottom:0.5rem;}
+.sec-h2{font-family:var(--font-display);font-size:clamp(1.9rem,3.5vw,2.8rem);font-weight:700;color:var(--navy);margin-bottom:2.5rem;line-height:1.1;letter-spacing:-0.02em;}
+
+/* SERVICES GRID */
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+.sc{background:var(--off);border:1px solid var(--border);border-radius:12px;padding:2rem 1.8rem;transition:all 0.2s;}
+.sc:hover{border-color:var(--sky);box-shadow:0 4px 20px rgba(74,158,202,0.12);}
+.sc-icon{font-size:2rem;margin-bottom:1rem;display:block;}
+.sc-name{font-family:var(--font-display);font-size:1.2rem;font-weight:700;color:var(--navy);margin-bottom:0.5rem;letter-spacing:-0.01em;}
+.sc-desc{font-size:0.82rem;color:var(--muted);line-height:1.6;}
+.sc-badge{display:inline-block;margin-top:0.8rem;background:var(--sky-pale);color:var(--sky);padding:0.2rem 0.7rem;border-radius:20px;font-size:0.68rem;font-weight:500;letter-spacing:0.06em;}
+
+/* HOW */
+#miten{background:var(--navy);color:var(--white);max-width:100%;padding:5.5rem 2.5rem;}
+#miten .inner{max-width:1100px;margin:0 auto;}
+#miten .eyebrow{color:var(--sky-light);}
+#miten .sec-h2{color:var(--white);}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:2rem;margin-top:2.5rem;}
+.step{text-align:center;}
+.step-circle{width:52px;height:52px;background:var(--sky);border-radius:50%;display:flex;align-items:center;justify-content:center;margin:0 auto 1rem;font-family:var(--font-display);font-size:1.3rem;font-weight:700;color:var(--white);}
+.step-title{font-weight:500;font-size:0.88rem;color:var(--white);margin-bottom:0.35rem;}
+.step-desc{font-size:0.75rem;color:rgba(255,255,255,0.45);line-height:1.55;}
+
+/* REVIEWS */
+.reviews-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;margin-top:2.5rem;}
+.rc{background:var(--white);border:1px solid var(--border);border-radius:12px;padding:1.8rem;}
+.rc-stars{color:var(--sky);font-size:0.9rem;margin-bottom:0.8rem;letter-spacing:0.1em;}
+.rc-text{font-size:0.84rem;color:#4a6070;line-height:1.7;font-style:italic;margin-bottom:1rem;}
+.rc-author{font-size:0.68rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--muted);font-weight:500;}
+
+/* CONTACT */
+#yhteystiedot{padding:5.5rem 2.5rem;}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:4rem;margin-top:2.5rem;align-items:start;}
+.ci{display:flex;gap:1rem;margin-bottom:1.8rem;}
+.ci-box{width:42px;height:42px;background:var(--sky-pale);border:1px solid var(--border);border-radius:8px;display:flex;align-items:center;justify-content:center;font-size:1rem;flex-shrink:0;}
+.ci-label{font-size:0.63rem;text-transform:uppercase;letter-spacing:0.12em;color:var(--muted);margin-bottom:0.25rem;}
+.ci-val{font-size:0.95rem;color:var(--navy);}
+.ci-val a{color:var(--navy);text-decoration:none;transition:color 0.2s;}
+.ci-val a:hover{color:var(--sky);}
+
+.cta-box{background:var(--navy);border-radius:16px;padding:2.5rem;text-align:center;}
+.cta-box-h{font-family:var(--font-display);font-size:1.7rem;font-weight:700;color:var(--white);margin-bottom:0.7rem;letter-spacing:-0.02em;}
+.cta-box-p{font-size:0.85rem;color:rgba(255,255,255,0.55);margin-bottom:2rem;line-height:1.65;}
+.btn-white{display:inline-flex;align-items:center;gap:0.5rem;background:var(--sky);color:var(--white);padding:1rem 2.5rem;border-radius:6px;text-decoration:none;font-weight:500;font-size:0.9rem;transition:background 0.2s;}
+.btn-white:hover{background:var(--sky-light);color:var(--navy);}
+
+/* FOOTER */
+footer{background:var(--navy);border-top:1px solid rgba(255,255,255,0.07);padding:2rem 2.5rem;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:1rem;}
+.footer-logo{font-family:var(--font-display);font-size:1.1rem;color:var(--white);}
+.footer-logo span{color:var(--sky);font-style:italic;}
+.footer-copy{font-size:0.68rem;color:rgba(255,255,255,0.25);}
+
+/* FLOAT */
+.float-cta{position:fixed;bottom:2rem;right:2rem;z-index:200;background:var(--sky);color:var(--white);padding:0.9rem 1.5rem;border-radius:50px;display:flex;align-items:center;gap:0.5rem;text-decoration:none;font-weight:500;font-size:0.85rem;box-shadow:0 4px 20px rgba(74,158,202,0.4);animation:pulse 3s infinite;}
+@keyframes pulse{0%,100%{box-shadow:0 4px 20px rgba(74,158,202,0.4);}50%{box-shadow:0 4px 30px rgba(74,158,202,0.7);}}
+
+/* ANIM */
+.fade-up{opacity:0;transform:translateY(20px);transition:opacity 0.6s ease,transform 0.6s ease;}
+.fade-up.visible{opacity:1;transform:translateY(0);}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  #hero{grid-template-columns:1fr;}
+  .hero-right{display:none;}
+  .services-grid,.reviews-grid{grid-template-columns:1fr 1fr;}
+  .steps{grid-template-columns:1fr 1fr;}
+  .contact-grid{grid-template-columns:1fr;}
+  nav{padding:1rem 1.5rem;}
+  .nav-links{display:none;}
+}
+@media(max-width:600px){
+  .services-grid,.reviews-grid,.steps{grid-template-columns:1fr;}
+  .hero-left{padding:3rem 1.5rem;}
+  #palvelut,#miten,#arvostelut .inner,#yhteystiedot{padding:4rem 1.5rem;}
+}
+</style>
+</head>
+<body class="lang-fi" id="body">
+
+<a href="tel:+358447220902" class="float-cta">
+  <span>📞</span>
+  <span class="fi">Soita nyt</span>
+  <span class="en">Call now</span>
+</a>
+
+<nav>
+  <a href="#" class="nav-logo">Siivous <span>Vantaa</span></a>
+  <ul class="nav-links">
+    <li><a href="#palvelut" class="fi">Palvelut</a><a href="#palvelut" class="en">Services</a></li>
+    <li><a href="#miten" class="fi">Miten toimii?</a><a href="#miten" class="en">How it works</a></li>
+    <li><a href="#arvostelut" class="fi">Arvostelut</a><a href="#arvostelut" class="en">Reviews</a></li>
+    <li><a href="#yhteystiedot" class="fi">Yhteystiedot</a><a href="#yhteystiedot" class="en">Contact</a></li>
+    <li>
+      <button class="lang-btn active" id="btn-fi" onclick="setLang('fi')">FI</button>
+      <button class="lang-btn" id="btn-en" onclick="setLang('en')">EN</button>
+    </li>
+    <li><a href="tel:+358447220902" class="cta-nav">☎ 044 722 0902</a></li>
+  </ul>
+</nav>
+
+<section id="hero">
+  <div class="hero-left">
+    <p class="hero-tag fi">Vantaa · Monipuolinen siivouspalvelu</p>
+    <p class="hero-tag en">Vantaa · Versatile cleaning service</p>
+
+    <h1 class="fi">Puhdas tila,<br><em>huoleton arki</em></h1>
+    <h1 class="en">Clean space,<br><em>worry-free life</em></h1>
+
+    <p class="hero-sub fi">Koteja, toimistoja ja yrityksiä siivotaan ammattitaidolla Vantaalla ja pääkaupunkiseudulla. Luotettava, nopea ja edullinen.</p>
+    <p class="hero-sub en">Homes, offices and businesses cleaned professionally in Vantaa and the Helsinki area. Reliable, fast and affordable.</p>
+
+    <div class="hero-btns">
+      <a href="tel:+358447220902" class="btn-primary">📞 <span class="fi">Pyydä tarjous</span><span class="en">Get a quote</span></a>
+      <a href="#palvelut" class="btn-ghost"><span class="fi">Katso palvelut →</span><span class="en">View services →</span></a>
+    </div>
+
+    <div class="hero-stats">
+      <div class="stat-box">
+        <div class="stat-n">5★</div>
+        <div class="stat-l fi">Arvio</div>
+        <div class="stat-l en">Rating</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-n">2in1</div>
+        <div class="stat-l fi">Koti & yritys</div>
+        <div class="stat-l en">Home & office</div>
+      </div>
+      <div class="stat-box">
+        <div class="stat-n">PKS</div>
+        <div class="stat-l fi">Palvelualue</div>
+        <div class="stat-l en">Service area</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero-right">
+    <div class="service-list">
+      <div class="svc-pill">
+        <span class="svc-pill-icon">🏠</span>
+        <div>
+          <p class="svc-pill-name fi">Kotisiivous</p>
+          <p class="svc-pill-name en">Home cleaning</p>
+          <p class="svc-pill-desc fi">Säännöllinen & kertaluonteinen</p>
+          <p class="svc-pill-desc en">Regular & one-off</p>
+        </div>
+      </div>
+      <div class="svc-pill">
+        <span class="svc-pill-icon">🏢</span>
+        <div>
+          <p class="svc-pill-name fi">Yrityssiivous</p>
+          <p class="svc-pill-name en">Office cleaning</p>
+          <p class="svc-pill-desc fi">Toimistot ja liiketilat</p>
+          <p class="svc-pill-desc en">Offices and business premises</p>
+        </div>
+      </div>
+      <div class="svc-pill">
+        <span class="svc-pill-icon">🔑</span>
+        <div>
+          <p class="svc-pill-name fi">Loppusiivous</p>
+          <p class="svc-pill-name en">End-of-tenancy</p>
+          <p class="svc-pill-desc fi">Muuton yhteydessä</p>
+          <p class="svc-pill-desc en">When moving out</p>
+        </div>
+      </div>
+      <div class="svc-pill">
+        <span class="svc-pill-icon">🧹</span>
+        <div>
+          <p class="svc-pill-name fi">Syväsiivous</p>
+          <p class="svc-pill-name en">Deep clean</p>
+          <p class="svc-pill-desc fi">Perusteellinen puhdistus</p>
+          <p class="svc-pill-desc en">Thorough top-to-bottom clean</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="strip">
+  <div class="strip-item">✓ <span class="fi">Luotettava palvelu</span><span class="en">Reliable service</span></div>
+  <div class="strip-item">📍 <span>Liljatie 12, 01300 Vantaa</span></div>
+  <div class="strip-item">☎ <span>044 722 0902</span></div>
+  <div class="strip-item">🏢 <span class="fi">Koti & yritys</span><span class="en">Home & office</span></div>
+</div>
+
+<section id="palvelut">
+  <div class="fade-up">
+    <p class="eyebrow fi">Mitä tarjoamme</p>
+    <p class="eyebrow en">What we offer</p>
+    <h2 class="sec-h2 fi">Palvelumme</h2>
+    <h2 class="sec-h2 en">Our services</h2>
+  </div>
+  <div class="services-grid fade-up">
+    <div class="sc">
+      <span class="sc-icon">🏠</span>
+      <h3 class="sc-name fi">Kotisiivous</h3>
+      <h3 class="sc-name en">Home Cleaning</h3>
+      <p class="sc-desc fi">Säännöllinen tai kertaluonteinen kotisiivous. Imurointi, pyyhintä, kylpyhuone, keittiö – kaikki kuntoon.</p>
+      <p class="sc-desc en">Regular or one-off home cleaning. Vacuuming, wiping, bathroom, kitchen – everything taken care of.</p>
+      <span class="sc-badge fi">Suosituin</span>
+      <span class="sc-badge en">Most popular</span>
+    </div>
+    <div class="sc">
+      <span class="sc-icon">🏢</span>
+      <h3 class="sc-name fi">Yrityssiivous</h3>
+      <h3 class="sc-name en">Office Cleaning</h3>
+      <p class="sc-desc fi">Toimistot, liiketilat ja muut yrityskohteet. Puhdas tila parantaa työntekijöiden viihtyvyyttä.</p>
+      <p class="sc-desc en">Offices, retail spaces and business premises. A clean environment improves employee wellbeing.</p>
+      <span class="sc-badge fi">Sopimushinta</span>
+      <span class="sc-badge en">Contract pricing</span>
+    </div>
+    <div class="sc">
+      <span class="sc-icon">🔑</span>
+      <h3 class="sc-name fi">Loppusiivous</h3>
+      <h3 class="sc-name en">End-of-Tenancy</h3>
+      <p class="sc-desc fi">Muuton yhteydessä perusteellinen loppusiivous. Täytämme isännöitsijän tarkistuslistan.</p>
+      <p class="sc-desc en">Thorough end-of-tenancy clean when moving. We follow the landlord's checklist for deposit return.</p>
+      <span class="sc-badge fi">Takuu</span>
+      <span class="sc-badge en">Guaranteed</span>
+    </div>
+    <div class="sc">
+      <span class="sc-icon">🧹</span>
+      <h3 class="sc-name fi">Syväsiivous</h3>
+      <h3 class="sc-name en">Deep Clean</h3>
+      <p class="sc-desc fi">Perusteellinen siivous joka nurkkaan. Täydellinen kevätsiivous tai muuton yhteydessä.</p>
+      <p class="sc-desc en">Thorough clean reaching every corner. Perfect for spring cleaning or moving in.</p>
+      <span class="sc-badge fi">Perusteellinen</span>
+      <span class="sc-badge en">Thorough</span>
+    </div>
+    <div class="sc">
+      <span class="sc-icon">🪟</span>
+      <h3 class="sc-name fi">Ikkunanpesu</h3>
+      <h3 class="sc-name en">Window Cleaning</h3>
+      <p class="sc-desc fi">Ikkunat, karmit ja puitteet pestään sisältä ja ulkoa. Kirkas ja puhdas lopputulos.</p>
+      <p class="sc-desc en">Windows, frames and sills washed inside and out. Crystal-clear results every time.</p>
+      <span class="sc-badge fi">Lisäpalvelu</span>
+      <span class="sc-badge en">Add-on</span>
+    </div>
+    <div class="sc">
+      <span class="sc-icon">✨</span>
+      <h3 class="sc-name fi">Räätälöity paketti</h3>
+      <h3 class="sc-name en">Custom Package</h3>
+      <p class="sc-desc fi">Kerro tarpeesi, rakennamme juuri sinulle sopivan siivouskokonaisuuden ja hinnan.</p>
+      <p class="sc-desc en">Tell us your needs – we build a cleaning package and price tailored just for you.</p>
+      <span class="sc-badge fi">Ota yhteyttä</span>
+      <span class="sc-badge en">Get in touch</span>
+    </div>
+  </div>
+</section>
+
+<section id="miten">
+  <div class="inner">
+    <div class="fade-up">
+      <p class="eyebrow fi">Yksinkertainen prosessi</p>
+      <p class="eyebrow en">Simple process</p>
+      <h2 class="sec-h2 fi">Miten se toimii?</h2>
+      <h2 class="sec-h2 en">How does it work?</h2>
+    </div>
+    <div class="steps fade-up">
+      <div class="step">
+        <div class="step-circle">1</div>
+        <p class="step-title fi">Ota yhteyttä</p>
+        <p class="step-title en">Contact us</p>
+        <p class="step-desc fi">Soita tai lähetä viesti. Kerromme hinnan nopeasti.</p>
+        <p class="step-desc en">Call or message us. We'll give you a price quickly.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">2</div>
+        <p class="step-title fi">Sovitaan aika</p>
+        <p class="step-title en">Book a time</p>
+        <p class="step-desc fi">Valitsemme sinulle sopivan ajankohdan joustavasti.</p>
+        <p class="step-desc en">We pick a time that works for you, flexibly.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">3</div>
+        <p class="step-title fi">Siivotaan</p>
+        <p class="step-title en">We clean</p>
+        <p class="step-desc fi">Tulemme paikalle ja teemme työn huolellisesti.</p>
+        <p class="step-desc en">We arrive and clean thoroughly and professionally.</p>
+      </div>
+      <div class="step">
+        <div class="step-circle">4</div>
+        <p class="step-title fi">Nauti puhtaudesta</p>
+        <p class="step-title en">Enjoy the clean</p>
+        <p class="step-desc fi">Valmis! Jos jokin ei miellytä, korjaamme ilmaiseksi.</p>
+        <p class="step-desc en">Done! Not happy? We fix it for free.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="arvostelut">
+  <div class="inner">
+    <div class="fade-up">
+      <p class="eyebrow fi">Asiakkaiden sanoin</p>
+      <p class="eyebrow en">In customers' words</p>
+      <h2 class="sec-h2 fi">Mitä asiakkaat sanovat</h2>
+      <h2 class="sec-h2 en">What customers say</h2>
+    </div>
+    <div class="reviews-grid fade-up">
+      <div class="rc">
+        <div class="rc-stars">★★★★★</div>
+        <p class="rc-text fi">"Todella luotettava ja huolellinen palvelu. Kotimme on aina siisti heidän käynnin jälkeen. Suosittelen kaikille!"</p>
+        <p class="rc-text en">"Really reliable and careful service. Our home is always spotless after their visit. I recommend to everyone!"</p>
+        <p class="rc-author">Asiakasarvio · 5/5</p>
+      </div>
+      <div class="rc">
+        <div class="rc-stars">★★★★★</div>
+        <p class="rc-text fi">"Toimistomme siivous hoituu täsmällisesti ja laadukkaasti joka viikko. Erinomainen yhteistyökumppani yritykselle."</p>
+        <p class="rc-text en">"Our office cleaning is handled punctually and to high quality every week. An excellent business partner."</p>
+        <p class="rc-author">Yritysasiakas · 5/5</p>
+      </div>
+      <div class="rc">
+        <div class="rc-stars">★★★★★</div>
+        <p class="rc-text fi">"Loppusiivous tehtiin perusteellisesti ja sain koko vakuuden takaisin. Nopea ja ammattitaitoinen palvelu!"</p>
+        <p class="rc-text en">"End-of-tenancy clean was done thoroughly and I got my full deposit back. Fast and professional service!"</p>
+        <p class="rc-author">Asiakasarvio · 5/5</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="yhteystiedot">
+  <div class="fade-up">
+    <p class="eyebrow fi">Ota yhteyttä</p>
+    <p class="eyebrow en">Get in touch</p>
+    <h2 class="sec-h2 fi">Pyydä tarjous tänään</h2>
+    <h2 class="sec-h2 en">Request a quote today</h2>
+  </div>
+  <div class="contact-grid fade-up">
+    <div>
+      <div class="ci">
+        <div class="ci-box">📞</div>
+        <div>
+          <p class="ci-label fi">Puhelin</p><p class="ci-label en">Phone</p>
+          <p class="ci-val"><a href="tel:+358447220902">044 722 0902</a></p>
+        </div>
+      </div>
+      <div class="ci">
+        <div class="ci-box">📍</div>
+        <div>
+          <p class="ci-label fi">Osoite</p><p class="ci-label en">Address</p>
+          <p class="ci-val">Liljatie 12, 01300 Vantaa</p>
+        </div>
+      </div>
+      <div class="ci">
+        <div class="ci-box">🗺️</div>
+        <div>
+          <p class="ci-label fi">Palvelualue</p><p class="ci-label en">Service area</p>
+          <p class="ci-val fi">Vantaa, Helsinki, Espoo, Kerava</p>
+          <p class="ci-val en">Vantaa, Helsinki, Espoo, Kerava</p>
+        </div>
+      </div>
+      <div class="ci">
+        <div class="ci-box">🏢</div>
+        <div>
+          <p class="ci-label fi">Palvelemme</p><p class="ci-label en">We serve</p>
+          <p class="ci-val fi">Kotitaloudet & yritykset</p>
+          <p class="ci-val en">Households & businesses</p>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="cta-box">
+        <p class="cta-box-h fi">Ilmainen tarjous</p>
+        <p class="cta-box-h en">Free quote</p>
+        <p class="cta-box-p fi">Soita ja kerro mitä tarvitset – annamme hinnan heti. Nopea vastaus, ei sitoumuksia.</p>
+        <p class="cta-box-p en">Call and tell us what you need – we'll give you a price straight away. Fast response, no commitment.</p>
+        <a href="tel:+358447220902" class="btn-white">📞 044 722 0902</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Siivous <span>Vantaa</span></div>
+  <p class="footer-copy fi">© 2025 Siivous Vantaa · Liljatie 12, 01300 Vantaa</p>
+  <p class="footer-copy en">© 2025 Siivous Vantaa · Liljatie 12, 01300 Vantaa</p>
+  <div style="font-size:0.68rem;color:rgba(255,255,255,0.15);font-family:monospace;">FI / EN</div>
+</footer>
+
+<script>
+function setLang(lang){
+  document.getElementById('body').className='lang-'+lang;
+  document.documentElement.lang=lang;
+  document.getElementById('btn-fi').classList.toggle('active',lang==='fi');
+  document.getElementById('btn-en').classList.toggle('active',lang==='en');
+}
+const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible');});},{threshold:0.1});
+document.querySelectorAll('.fade-up').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
